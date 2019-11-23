@@ -6,7 +6,7 @@ http://
 ---------------------
 
 
-### [유저정보]()
+### [유저정보](https://github.com/SOPT-hapdong/SEVER/wiki/%EC%9C%A0%EC%A0%80-%EC%A0%95%EB%B3%B4)
 
 ### [실시간 인기글]()
 
