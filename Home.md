@@ -10,7 +10,7 @@ http://
 
 ### [실시간 인기글](https://github.com/SOPT-hapdong/SEVER/wiki/%EC%9C%A0%EC%A0%80-%EC%A0%95%EB%B3%B4)
 
-### [교내 소식]()
+### [교내 소식](https://github.com/SOPT-hapdong/SEVER/wiki/%EA%B5%90%EB%82%B4%EC%86%8C%EC%8B%9D)
 
 ### [핫 게시판]()
 
