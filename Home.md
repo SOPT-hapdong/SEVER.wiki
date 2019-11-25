@@ -12,10 +12,9 @@ http://13.124.134.215:4000
 ### [핫 게시판](https://github.com/SOPT-hapdong/SEVER/wiki/HOT%EA%B2%8C%EC%8B%9C%ED%8C%90)
 ### [게시판 즐겨찾기](https://github.com/SOPT-hapdong/SEVER/wiki/%EA%B2%8C%EC%8B%9C%ED%8C%90%EC%A6%90%EA%B2%A8%EC%B0%BE%EA%B8%B0)
 ### [교내 소식](https://github.com/SOPT-hapdong/SEVER/wiki/%EA%B5%90%EB%82%B4%EC%86%8C%EC%8B%9D)
-
-## 구현 미완료 
-
-
 ### [Best 게시판](https://github.com/SOPT-hapdong/SEVER/wiki/Best-%EA%B2%8C%EC%8B%9C%ED%8C%90)
+
+
+
 
 
